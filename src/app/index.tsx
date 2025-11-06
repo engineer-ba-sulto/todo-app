@@ -19,7 +19,7 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-export default function Index() {
+export default function HomeScreen() {
   const { success, error } = useMigrations(db, migrations);
   const { data } = useLiveQuery(db.select().from(todoTable));
   const [isLoading, setIsLoading] = useState(false);
