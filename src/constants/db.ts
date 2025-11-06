@@ -3,7 +3,7 @@
  */
 export const DB_CONFIG = {
   /** データベースファイル名 */
-  fileName: "expo-sqlite-template.sqlite",
+  fileName: "todo-app.sqlite",
   /** 変更リスナーを有効化するか */
   enableChangeListener: true,
 } as const;
