@@ -1,4 +1,4 @@
-import { NativeTabs, Icon, Label } from "expo-router/unstable-native-tabs";
+import { Icon, Label, NativeTabs } from "expo-router/unstable-native-tabs";
 import "./global.css";
 
 export default function RootLayout() {
@@ -11,6 +11,10 @@ export default function RootLayout() {
       <NativeTabs.Trigger name="calendar">
         <Icon sf="calendar" />
         <Label>カレンダー</Label>
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="subscription">
+        <Icon sf="creditcard" />
+        <Label>サブスクリプション</Label>
       </NativeTabs.Trigger>
     </NativeTabs>
   );
