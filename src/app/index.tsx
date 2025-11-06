@@ -1,3 +1,4 @@
+import DummyAd from "@/components/dummy-ad";
 import TodoForm from "@/components/todo/TodoForm";
 import TodoItem from "@/components/todo/TodoItem";
 import db from "@/drizzle/db";
@@ -119,6 +120,7 @@ export default function Index() {
             )}
           </View>
         </ScrollView>
+        <DummyAd />
       </View>
 
       {/* Todo登録モーダル */}
