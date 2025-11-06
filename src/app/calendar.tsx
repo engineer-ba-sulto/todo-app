@@ -12,7 +12,7 @@ import { useState } from "react";
 import { Alert, ScrollView, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-export default function CalendarPage() {
+export default function CalendarScreen() {
   const { success, error } = useMigrations(db, migrations);
   const { data } = useLiveQuery(db.select().from(todoTable));
   const [selectedDate, setSelectedDate] = useState<Date | undefined>(undefined);
